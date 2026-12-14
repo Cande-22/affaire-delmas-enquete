@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Affaire Delmas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Police départementale · Enquête 04</p>
+      <h1>Affaire Delmas</h1>
+    </div>
+    <button id="accuse-button" class="accuse-button" type="button">Accuser</button>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section>
+        <p class="section-title">Personnes impliquées</p>
+        <div id="suspect-list" class="suspect-list"></div>
+      </section>
+      <section class="case-file">
+        <p class="section-title">Dossier</p>
+        <dl>
+          <dt>Victime</dt>
+          <dd>Victor Delmas, 41 ans</dd>
+          <dt>Décès</dt>
+          <dd>empoisonnement, vers 18 h</dd>
+          <dt>Lieu</dt>
+          <dd>Résidence privée</dd>
+        </dl>
+      </section>
+    </aside>
+
+    <section class="interrogation">
+      <div id="suspect-header" class="suspect-header"></div>
+      <div id="conversation" class="conversation">
+        <p class="empty-state">Sélectionne une personne pour commencer l’interrogatoire.</p>
+      </div>
+      <div class="question-panel">
+        <p class="section-title">Questions disponibles</p>
+        <div id="question-list" class="question-list"></div>
+      </div>
+    </section>
+
+    <aside class="evidence-panel">
+      <p class="section-title">Indices trouvés</p>
+      <div id="evidence-list" class="evidence-list"></div>
+    </aside>
+  </main>
+
+  <dialog id="accuse-dialog">
+    <form method="dialog" id="accuse-form">
+      <h2>Qui a tué Victor Delmas ?</h2>
+      <div id="accuse-options" class="accuse-options"></div>
+      <div class="dialog-actions">
+        <button value="cancel" class="secondary-button">Annuler</button>
+        <button id="submit-accusation" value="default" class="accuse-button">Valider</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
